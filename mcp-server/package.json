@@ -1,0 +1,33 @@
+{
+  "name": "ebay-seller-kit-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for one eBay seller account per process — listings, orders, true per-order fees, traffic, research and protection tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ebay-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"try{require('fs').chmodSync('dist/index.js',0o755)}catch(e){}\"",
+    "setup": "npm run build && node dist/setup.js",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.4.5",
+    "exifr": "^7.1.3",
+    "fast-xml-parser": "^5.10.1",
+    "sharp": "^0.35.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
