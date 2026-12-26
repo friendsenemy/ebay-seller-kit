@@ -1,0 +1,74 @@
+{
+  "_help": "Settings for ONE eBay account. Lives at ~/.ebay-seller-kit/profiles/<profile>/store.json. Fill in your own values; leave blank anything you do not use.",
+
+  "shop_name": "Your Shop Name",
+  "what_we_sell": "One line describing your inventory, e.g. 'vintage advertising signs' or 'used video game lots'",
+
+  "location": { "city_state": "City, State", "postal_code": "00000", "country": "US" },
+  "currency": "USD",
+  "dispatch_days": 1,
+
+  "policies": {
+    "_help": "Seller Hub > Account > Business policies. The ID is in each policy's URL.",
+    "payment_profile_id": "",
+    "shipping_profile_id": "",
+    "return_profile_id": ""
+  },
+
+  "listing": {
+    "title_max": 80,
+    "markdown": 0,
+    "_markdown_help": "If you run a markdown sale of $X off, put X here. Listings are sent at price + X so the sale brings buyers back to your price.",
+    "best_offer": true,
+    "condition_id_default": 3000,
+    "duration": "GTC",
+    "photo_max": 24,
+    "resize_px": 1600
+  },
+
+  "condition_text_default": "Please judge the condition from the photos - the item is shown from every angle and nothing is cropped out. Message us for a close-up or a measurement before you buy.",
+
+  "description": {
+    "about_heading": "ABOUT THIS ITEM",
+    "sections": [
+      {
+        "heading": "BUYING FROM US",
+        "bullets": [
+          "Offers are welcome.",
+          "Ships within 1 business day.",
+          "Returns accepted - see the return policy below."
+        ]
+      }
+    ],
+    "closing": ""
+  },
+
+  "banned_phrases": [],
+  "_banned_help": "Words that must never appear in a title or description (for example a claim you cannot back up). Publishing is blocked if one is found.",
+
+  "pricing": {
+    "_help": "Optional notes Claude uses when pricing - your floors and tiers, in your own words.",
+    "notes": ""
+  },
+
+  "promoted_listings": { "campaign_id": "", "ad_rate_percent": "2.0" },
+  "markdown_sale": { "promotion_id": "" },
+
+  "bots": {
+    "thanks": {
+      "enabled": false,
+      "subject": "Thank you for your order",
+      "body": "Thank you for your order of {title}! It is being packed now. If you collect anything else, reply here on eBay and we will let you know when something comes in.",
+      "lookback_days": 3,
+      "buyer_cooldown_days": 30
+    },
+    "feedback_replies": {
+      "enabled": false,
+      "replies": ["Thank you for your purchase - hope to see you again!"]
+    }
+  },
+
+  "house_rules": [
+    "Write any standing instructions for Claude here, one per line, e.g. 'Always set item weight' or 'Never offer free shipping on large items'."
+  ]
+}
