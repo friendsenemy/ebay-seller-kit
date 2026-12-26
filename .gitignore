@@ -1,0 +1,14 @@
+# Never commit account data
+.env
+.env.*
+!.env.example
+profiles/
+.ebay-seller-kit/
+*.tok*
+*token*.json
+work/
+# Build output
+node_modules/
+dist/
+__pycache__/
+*.pyc
